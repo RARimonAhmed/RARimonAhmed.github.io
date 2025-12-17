@@ -1861,9 +1861,15 @@
             margin-bottom: 30px;
         }
 
+        .footer-brand {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
         .footer-brand h3 {
             font-size: 1.5rem;
-            margin-bottom: 12px;
+            margin-bottom: 0;
             color: var(--primary);
             animation: pulse 3s infinite;
         }
@@ -2648,7 +2654,7 @@
                         <a href="https://github.com/RARimonAhmed" target="_blank" class="social-link" title="GitHub">
                             <i class="fab fa-github"></i>
                         </a>
-                        <a href="https://www.linkedin.com/in/ra-rimon-ahmed-a98a8926a/" target="_blank" class="social-link" title="LinkedIn">
+                        <a href="https://www.linkedin.com/in/ra-rimon-ahmed/" target="_blank" class="social-link" title="LinkedIn">
                             <i class="fab fa-linkedin-in"></i>
                         </a>
                     </div>
@@ -3108,12 +3114,12 @@
                     <i class="fas fa-file-pdf"></i>
                     <h3>Download My Resume</h3>
                     <p>Get my complete professional resume including detailed experience, education, skills, and project portfolio in PDF format.</p>
-                    <a href="Rimon_Ahmed_Mobile_App_Developer.pdf" download class="btn btn-primary" style="padding: 12px 32px; font-size: 1rem;">
+                    <a href="https://drive.google.com/uc?export=download&id=1-WShTvxJOKR-FoCJL3pTAk-PnHU8NEfR" download class="btn btn-primary" style="padding: 12px 32px; font-size: 1rem;">
                         <i class="fas fa-download"></i>
                         Download PDF Resume
                     </a>
                     <p class="mt-2" style="font-size: 0.85rem; color: var(--text-tertiary);">
-                        File: Rimon_Ahmed_Mobile_App_Developer.pdf (Updated December 2024)
+                        File: Rimon_Ahmed_Resume.pdf (Updated December 2024)
                     </p>
                 </section>
 
@@ -3166,7 +3172,7 @@
                         <a href="https://github.com/RARimonAhmed" target="_blank" class="social-link" title="GitHub">
                             <i class="fab fa-github"></i>
                         </a>
-                        <a href="https://www.linkedin.com/in/ra-rimon-ahmed-a98a8926a/" target="_blank" class="social-link" title="LinkedIn">
+                        <a href="https://www.linkedin.com/in/ra-rimon-ahmed/" target="_blank" class="social-link" title="LinkedIn">
                             <i class="fab fa-linkedin-in"></i>
                         </a>
                     </div>
@@ -3219,7 +3225,7 @@
                     <a href="https://github.com/RARimonAhmed" target="_blank" class="social-link" title="GitHub">
                         <i class="fab fa-github"></i>
                     </a>
-                    <a href="https://www.linkedin.com/in/ra-rimon-ahmed-a98a8926a/" target="_blank" class="social-link" title="LinkedIn">
+                    <a href="https://www.linkedin.com/in/ra-rimon-ahmed/" target="_blank" class="social-link" title="LinkedIn">
                         <i class="fab fa-linkedin-in"></i>
                     </a>
                 </div>
@@ -3403,10 +3409,10 @@
             btn.addEventListener('click', function(e) {
                 if (this.getAttribute('href') === '#cv') {
                     e.preventDefault();
-                    const cvLink = 'Rimon_Ahmed_Mobile_App_Developer.pdf';
+                    const cvLink = 'https://drive.google.com/uc?export=download&id=1-WShTvxJOKR-FoCJL3pTAk-PnHU8NEfR';
                     const link = document.createElement('a');
                     link.href = cvLink;
-                    link.download = 'Rimon_Ahmed_Mobile_App_Developer.pdf';
+                    link.download = 'Rimon_Ahmed_Resume.pdf';
                     document.body.appendChild(link);
                     link.click();
                     document.body.removeChild(link);
