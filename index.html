@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rimon Ahmed — Mobile Application Developer (Flutter, Kotlin, Swift)</title>
-<meta name="description" content="Rimon Ahmed is a Mobile Application Developer with 4 years of experience in Flutter, Kotlin and Swift. Main developer of Aissista, an AI writing assistant on Android, iOS, Windows, macOS and Linux.">
+<title>Rimon Ahmed — Mobile Application Developer (Flutter, Dart, Java, Kotlin)</title>
+<meta name="description" content="Rimon Ahmed is a Mobile Application Developer with 4 years of experience in Flutter, Dart, Java and Kotlin, building cross-platform apps. Main developer of Aissista, an AI writing assistant on Android, iOS, Windows, macOS and Linux.">
 <meta name="author" content="Rimon Ahmed">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b0f17" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://rarimonahmed.github.io/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Rimon Ahmed — Mobile Application Developer">
-<meta property="og:description" content="Flutter, Kotlin and Swift developer. Shipped Aissista to Google Play, the App Store and the Microsoft Store.">
+<meta property="og:description" content="Flutter, Dart, Java and Kotlin developer for cross-platform apps. Shipped Aissista to Google Play, the App Store and the Microsoft Store.">
 <meta property="og:url" content="https://rarimonahmed.github.io/">
 <meta property="og:image" content="https://rarimonahmed.github.io/assets/img/rimon.png">
 <meta name="twitter:card" content="summary">
@@ -35,7 +35,7 @@
   "url": "https://rarimonahmed.github.io/",
   "image": "https://rarimonahmed.github.io/assets/img/rimon.png",
   "address": { "@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD" },
-  "knowsAbout": ["Flutter", "Dart", "Kotlin", "Jetpack Compose", "Swift", "Android", "iOS", "Cross-platform development"],
+  "knowsAbout": ["Flutter", "Dart", "Java", "Kotlin", "Jetpack Compose", "Android", "iOS", "Cross-platform development"],
   "sameAs": ["https://github.com/RARimonAhmed", "https://www.linkedin.com/in/ra-rimon-ahmed/"]
 }
 </script>
@@ -120,13 +120,9 @@
   .meta { display: flex; flex-wrap: wrap; gap: 8px 20px; color: var(--ink-3); font-size: 14.5px; }
   .meta span, .meta a { display: inline-flex; align-items: center; gap: 7px; }
   .meta a:hover { color: var(--ink); }
-  .portrait { position: relative; border-radius: 24px; overflow: hidden; background: linear-gradient(160deg, #e9ecf2, #dfe3ea); aspect-ratio: 4 / 4.6; box-shadow: var(--shadow); }
-  [data-theme="dark"] .portrait { background: linear-gradient(160deg, #1b2230, #121823); }
-  .portrait img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
-  .portrait .tag { position: absolute; left: 16px; right: 16px; bottom: 16px; display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 14px; background: color-mix(in srgb, var(--surface) 90%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid var(--line); }
-  .portrait .tag img { width: 40px; height: 40px; border-radius: 10px; }
-  .portrait .tag b { display: block; font-size: 14.5px; }
-  .portrait .tag small { color: var(--ink-3); font-size: 12.5px; }
+  .portrait { position: relative; width: 100%; max-width: 380px; aspect-ratio: 1; margin-left: auto; border-radius: 50%; padding: 8px; background: conic-gradient(from 210deg, var(--accent), color-mix(in srgb, var(--accent) 25%, transparent), var(--accent)); box-shadow: 0 24px 48px -20px color-mix(in srgb, var(--accent) 45%, transparent); }
+  .portrait img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: 50% 12%; background: #e9ecf2; border: 6px solid var(--bg); }
+  [data-theme="dark"] .portrait img { background: #1b2230; }
 
   /* Metrics */
   .metrics { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); overflow: hidden; }
@@ -249,7 +245,7 @@
   @media (max-width: 980px) {
     .hero { padding: 48px 0 48px; }
     .hero-grid, .case, .contact { grid-template-columns: 1fr; }
-    .portrait { max-width: 400px; width: 100%; margin: 0 auto; aspect-ratio: 4 / 4.3; }
+    .portrait { max-width: 300px; margin: 0 auto; order: -1; }
     .grid, .skills { grid-template-columns: 1fr 1fr; }
     .metrics { grid-template-columns: 1fr 1fr; }
     .metric:nth-child(2) { border-right: 0; }
@@ -300,8 +296,7 @@
     .actions { gap: 6px; }
     .icon-btn, .actions .btn-sm { width: 38px; height: 38px; }
     .stores, .facts { grid-template-columns: 1fr; }
-    .portrait .tag { left: 10px; right: 10px; bottom: 10px; padding: 10px; }
-  }
+    }
   @media print { header.top, .contact .cta, footer { display: none; } .reveal { opacity: 1; transform: none; } }
 </style>
 </head>
@@ -364,7 +359,7 @@
     <div>
       <span class="status"><span class="dot"></span>Open to new roles &middot; Remote or Dhaka</span>
       <h1>Mobile apps that work <span class="soft">everywhere your users are.</span></h1>
-      <p class="lead">I'm Rimon, a Mobile Application Developer with <b>4 years</b> of experience in <b>Flutter, Kotlin and Swift</b>. I was the main developer of <b>Aissista</b>, an AI writing assistant that runs inside any app on Android, iOS, Windows, macOS and Linux.</p>
+      <p class="lead">I'm Rimon, a Mobile Application Developer with <b>4 years</b> of experience in <b>Flutter, Dart, Java and Kotlin</b>, building <b>cross-platform</b> apps. I was the main developer of <b>Aissista</b>, an AI writing assistant that runs inside any app on Android, iOS, Windows, macOS and Linux.</p>
       <div class="cta">
         <a class="btn btn-primary" href="#work">See my work</a>
         <a class="btn btn-ghost" href="assets/Rimon_Ahmed_Mobile_Application_Developer_CV.pdf" target="_blank" rel="noopener"><svg class="i"><use href="#i-download"/></svg>Resume (PDF)</a>
@@ -378,10 +373,6 @@
     </div>
     <div class="portrait">
       <img src="assets/img/rimon.png" alt="Portrait of Rimon Ahmed" width="465" height="536" fetchpriority="high">
-      <div class="tag">
-        <img src="assets/icons/com.aissista.aissista_ai.png" alt="" width="40" height="40">
-        <div><b>Aissista</b><small>Live on Google Play, App Store and Microsoft Store</small></div>
-      </div>
     </div>
   </div>
 </section>
@@ -404,14 +395,14 @@
     <article class="card case reveal">
       <div>
         <div class="case-head">
-          <img src="assets/icons/com.aissista.aissista_ai.png" alt="Aissista app icon" width="56" height="56">
+          <img src="assets/icons/com.aissista.aissista_ai.png?v=2" alt="Aissista app icon" width="56" height="56">
           <div><h3>Aissista</h3><p>Solution Explorer LLC &middot; 2026</p></div>
         </div>
         <p class="body">I was the main developer of the Flutter app, with 630+ commits over the year. It runs as one Dart codebase with separate Flutter engines for the main app, the writing overlay and the desktop prompt panel, linked to native code on each platform through platform channels. I also rebuilt the Android app natively in Kotlin and Jetpack Compose.</p>
         <ul class="facts">
           <li><b>Role</b>Main developer</li>
           <li><b>Commits</b>630+ in 2026</li>
-          <li><b>Stack</b>Flutter, Kotlin, Swift, C++</li>
+          <li><b>Stack</b>Flutter, Kotlin, Jetpack Compose</li>
           <li><b>Distribution</b>3 stores + website</li>
         </ul>
         <div class="stores">
@@ -423,9 +414,9 @@
       </div>
       <div class="platforms">
         <div class="plat"><div class="plat-top"><b>Android</b><span class="chip">Kotlin &middot; Compose</span></div><p>Accessibility Service that detects selected text in any app, a floating bubble and overlay, Replace / Insert back into the field, and a custom keyboard (IME) with an AI toolbar. Background parts run in separate processes with an AES-GCM encrypted session.</p></div>
-        <div class="plat"><div class="plat-top"><b>iOS</b><span class="chip">Swift</span></div><p>Keyboard extension with AI toolbar, dark mode and emoji panel, plus a Share extension. Sign-in shared through App Groups and Keychain. Resolved the App Store review rejection.</p></div>
-        <div class="plat"><div class="plat-top"><b>Windows</b><span class="chip">C++ &middot; MSIX</span></div><p>System-wide text selection, floating button, global prompt hotkeys, tray and launch at startup. Packaged MSIX for the Microsoft Store and an Inno Setup installer.</p></div>
-        <div class="plat"><div class="plat-top"><b>macOS</b><span class="chip">Swift &middot; AX API</span></div><p>Selection capture through the Accessibility API and paste-back with CGEvent. Signed and notarized DMG built with GitHub Actions for download from the website.</p></div>
+        <div class="plat"><div class="plat-top"><b>iOS</b><span class="chip">App extensions</span></div><p>Keyboard extension with AI toolbar, dark mode and emoji panel, plus a Share extension. Sign-in shared through App Groups and Keychain. Resolved the App Store review rejection.</p></div>
+        <div class="plat"><div class="plat-top"><b>Windows</b><span class="chip">Desktop &middot; MSIX</span></div><p>System-wide text selection, floating button, global prompt hotkeys, tray and launch at startup. Packaged MSIX for the Microsoft Store and an Inno Setup installer.</p></div>
+        <div class="plat"><div class="plat-top"><b>macOS</b><span class="chip">AX API &middot; DMG</span></div><p>Selection capture through the Accessibility API and paste-back with CGEvent. Signed and notarized DMG built with GitHub Actions for download from the website.</p></div>
         <div class="plat"><div class="plat-top"><b>Linux</b><span class="chip">GTK &middot; .deb</span></div><p>Selection overlay, global hotkeys, .deb packaging and CI on Ubuntu 22.04 and 24.04.</p></div>
       </div>
     </article>
@@ -504,42 +495,42 @@
 
     <div class="grid">
       <article class="card proj reveal">
-        <div class="proj-top"><img src="assets/icons/com.spagreen.cctv.png" alt="" width="48" height="48" loading="lazy"><div><b>CamView TV</b><small>CCTV monitoring</small></div></div>
+        <div class="proj-top"><img src="assets/icons/com.spagreen.cctv.png?v=2" alt="" width="48" height="48" loading="lazy"><div><b>CamView TV</b><small>CCTV monitoring</small></div></div>
         <p>Watch several CCTV cameras at once on phone or TV, with camera management and a privacy lock.</p>
         <div class="tags"><span>Flutter</span><span>Android TV</span><span>Streaming</span></div>
         <div class="proj-foot"><span class="stat">100K+ downloads</span><a href="https://play.google.com/store/apps/details?id=com.spagreen.cctv" target="_blank" rel="noopener">Google Play<svg class="i"><use href="#i-arrow"/></svg></a></div>
       </article>
 
       <article class="card proj reveal">
-        <div class="proj-top"><img src="assets/icons/com.oxoo.spagreen.png" alt="" width="48" height="48" loading="lazy"><div><b>OXOO Flutter</b><small>Live TV &amp; movies</small></div></div>
+        <div class="proj-top"><img src="assets/icons/com.oxoo.spagreen.png?v=2" alt="" width="48" height="48" loading="lazy"><div><b>OXOO Flutter</b><small>Live TV &amp; movies</small></div></div>
         <p>A commercial streaming app for live TV, movies and series, sold to businesses on CodeCanyon.</p>
         <div class="tags"><span>Flutter</span><span>REST API</span><span>Video</span></div>
         <div class="proj-foot"><span class="stat">Sold on CodeCanyon</span><a href="https://codecanyon.net/item/oxoo-flutter-live-tv-movie-portal-app-for-ios-and-android/33392875" target="_blank" rel="noopener">CodeCanyon<svg class="i"><use href="#i-arrow"/></svg></a></div>
       </article>
 
       <article class="card proj reveal">
-        <div class="proj-top"><img src="assets/icons/com.spagreen.flixootv.png" alt="" width="48" height="48" loading="lazy"><div><b>Flixoo Smart TV</b><small>Android TV streaming</small></div></div>
+        <div class="proj-top"><img src="assets/icons/com.spagreen.flixootv.png?v=2" alt="" width="48" height="48" loading="lazy"><div><b>Flixoo Smart TV</b><small>Android TV streaming</small></div></div>
         <p>A TV-first streaming app with large-screen layouts and full remote-control navigation.</p>
         <div class="tags"><span>Flutter</span><span>Android TV</span><span>D-pad UI</span></div>
         <div class="proj-foot"><span class="stat">5K+ downloads</span><a href="https://play.google.com/store/apps/details?id=com.spagreen.flixootv" target="_blank" rel="noopener">Google Play<svg class="i"><use href="#i-arrow"/></svg></a></div>
       </article>
 
       <article class="card proj reveal">
-        <div class="proj-top"><img src="assets/icons/com.amarschool.app.png" alt="" width="48" height="48" loading="lazy"><div><b>Amar School</b><small>School management</small></div></div>
+        <div class="proj-top"><img src="assets/icons/com.amarschool.app.png?v=2" alt="" width="48" height="48" loading="lazy"><div><b>Amar School</b><small>School management</small></div></div>
         <p>Attendance, results and parent-teacher communication for schools in one app.</p>
         <div class="tags"><span>Flutter</span><span>Firebase</span><span>REST API</span></div>
         <div class="proj-foot"><span class="stat">10K+ downloads</span><a href="https://play.google.com/store/apps/details?id=com.amarschool.app" target="_blank" rel="noopener">Google Play<svg class="i"><use href="#i-arrow"/></svg></a></div>
       </article>
 
       <article class="card proj reveal">
-        <div class="proj-top"><img src="assets/icons/com.delix.rider.png" alt="" width="48" height="48" loading="lazy"><div><b>Delix Courier</b><small>Rider &amp; Merchant apps</small></div></div>
+        <div class="proj-top"><img src="assets/icons/com.delix.rider.png?v=2" alt="" width="48" height="48" loading="lazy"><div><b>Delix Courier</b><small>Rider &amp; Merchant apps</small></div></div>
         <p>Two courier apps: riders handle pickups and deliveries, merchants book and track parcels.</p>
         <div class="tags"><span>Flutter</span><span>REST API</span><span>Logistics</span></div>
         <div class="proj-foot"><a href="https://play.google.com/store/apps/details?id=com.delix.merchant" target="_blank" rel="noopener">Merchant<svg class="i"><use href="#i-arrow"/></svg></a><a href="https://play.google.com/store/apps/details?id=com.delix.rider" target="_blank" rel="noopener">Rider<svg class="i"><use href="#i-arrow"/></svg></a></div>
       </article>
 
       <article class="card proj reveal">
-        <div class="proj-top"><img src="assets/icons/com.paran_computer.png" alt="" width="48" height="48" loading="lazy"><div><b>PARAN Computer</b><small>Training institute</small></div></div>
+        <div class="proj-top"><img src="assets/icons/com.paran_computer.png?v=2" alt="" width="48" height="48" loading="lazy"><div><b>PARAN Computer</b><small>Training institute</small></div></div>
         <p>Courses, student portal and learning resources for a computer training institute.</p>
         <div class="tags"><span>Flutter</span><span>REST API</span><span>Education</span></div>
         <div class="proj-foot"><span class="stat">500+ downloads</span><a href="https://play.google.com/store/apps/details?id=com.paran_computer" target="_blank" rel="noopener">Google Play<svg class="i"><use href="#i-arrow"/></svg></a></div>
@@ -555,7 +546,7 @@
     <p class="intro">From the Flutter UI down to native OS integration, and through to store release.</p>
 
     <div class="skills">
-      <div class="card skill reveal"><h3><svg class="i"><use href="#i-code"/></svg>Languages</h3><div class="tags"><span>Dart</span><span>Kotlin</span><span>Swift</span><span>Java</span><span>C++</span><span>SQL</span></div></div>
+      <div class="card skill reveal"><h3><svg class="i"><use href="#i-code"/></svg>Languages</h3><div class="tags"><span>Dart</span><span>Java</span><span>Kotlin</span><span>SQL</span></div></div>
       <div class="card skill reveal"><h3><svg class="i"><use href="#i-layers"/></svg>Frameworks</h3><div class="tags"><span>Flutter</span><span>Jetpack Compose</span><span>Android SDK</span><span>iOS extensions</span><span>Win32</span><span>AppKit</span><span>GTK</span></div></div>
       <div class="card skill reveal"><h3><svg class="i"><use href="#i-cpu"/></svg>Native integration</h3><div class="tags"><span>Accessibility Services</span><span>System overlays</span><span>Custom keyboards</span><span>Share extensions</span><span>Platform channels</span><span>Global hotkeys</span></div></div>
       <div class="card skill reveal"><h3><svg class="i"><use href="#i-grid"/></svg>Architecture &amp; state</h3><div class="tags"><span>Clean Architecture</span><span>MVVM</span><span>Repository</span><span>Multi-process Android</span><span>GetX</span><span>Riverpod</span><span>Provider</span><span>BLoC</span></div></div>
